@@ -1,0 +1,70 @@
+{
+  "evaluated": 100,
+  "counts": {
+    "scenarios": 100,
+    "turns": 300,
+    "followups": 200,
+    "correct_turns": 300,
+    "correct_followups": 200,
+    "complete_scenarios": 100
+  },
+  "breakdown": {
+    "en": {
+      "scenarios": 34,
+      "turns": 102,
+      "followups": 68,
+      "correct_turns": 102,
+      "correct_followups": 68,
+      "complete_scenarios": 34
+    },
+    "roman-ur": {
+      "scenarios": 33,
+      "turns": 99,
+      "followups": 66,
+      "correct_turns": 99,
+      "correct_followups": 66,
+      "complete_scenarios": 33
+    },
+    "ur": {
+      "scenarios": 33,
+      "turns": 99,
+      "followups": 66,
+      "correct_turns": 99,
+      "correct_followups": 66,
+      "complete_scenarios": 33
+    }
+  },
+  "errors": [],
+  "split": "conversations",
+  "configuration": {
+    "gemini_configured": false,
+    "gemini": null,
+    "offline": null,
+    "active": "Grounded knowledge",
+    "mode": "offline",
+    "models": [
+      {
+        "name": "Gemini Flash",
+        "available": false,
+        "detail": "API key absent"
+      },
+      {
+        "name": "CPU language model",
+        "available": false,
+        "detail": "Local runtime unavailable"
+      },
+      {
+        "name": "Grounded knowledge",
+        "available": true,
+        "detail": "Retrieval and deterministic tools"
+      }
+    ],
+    "retrieval": "hybrid",
+    "knowledge_records": 1000,
+    "embedding": "multilingual-e5-small",
+    "embedding_issue": null,
+    "calibrated": true
+  },
+  "elapsed_seconds": 7.56,
+  "complete_split": true
+}

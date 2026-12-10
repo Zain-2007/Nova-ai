@@ -1,0 +1,219 @@
+{
+  "split": "test",
+  "evaluated": 20,
+  "complete_split": false,
+  "generated_at": "2026-12-10T13:41:30+05:00",
+  "test_sha256": {
+    "test.csv": "6e2cc36f57a11f19f26f6fd6dd64ccb94d1e2f966e76c88f943b9d049c11662f",
+    "answer_key.csv": "817a247a610390e91ce5ff585d12c7fee4cfdad435a3f8f895fd9930a48ab563"
+  },
+  "configuration": {
+    "with_models": true,
+    "lexical_only": false,
+    "status": {
+      "gemini_configured": false,
+      "gemini": null,
+      "offline": null,
+      "active": "Grounded knowledge",
+      "mode": "offline",
+      "models": [
+        {
+          "name": "Gemini Flash",
+          "available": false,
+          "detail": "API key absent"
+        },
+        {
+          "name": "CPU language model",
+          "available": false,
+          "detail": "Local runtime unavailable"
+        },
+        {
+          "name": "Grounded knowledge",
+          "available": true,
+          "detail": "Retrieval and deterministic tools"
+        }
+      ],
+      "retrieval": "hybrid",
+      "knowledge_records": 1000,
+      "embedding": "multilingual-e5-small",
+      "embedding_issue": null,
+      "calibrated": true
+    }
+  },
+  "elapsed_seconds": 13.93,
+  "index_seconds": 13.689,
+  "metrics": {
+    "overall_pass_rate": 1.0,
+    "supported_accuracy": 1.0,
+    "unsupported_rejection": 1.0,
+    "clarification_rate": 1.0,
+    "false_answer_rate": 0.0,
+    "citation_accuracy": 1.0,
+    "language_signal_rate": 0.9,
+    "p50_ms": 10.78,
+    "p95_ms": 21.43
+  },
+  "counts": {
+    "supported": 16,
+    "unsupported": 2,
+    "clarification": 2,
+    "passed": 20,
+    "false_answers": 0,
+    "references": 17,
+    "matching_references": 17,
+    "completion_models": {
+      "Grounded knowledge": 20
+    },
+    "failure_reasons": {}
+  },
+  "breakdown": {
+    "language": {
+      "en": {
+        "evaluated": 3,
+        "passed": 3,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": 1.0,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 11.2,
+        "p95_ms": 21.43
+      },
+      "roman-ur": {
+        "evaluated": 8,
+        "passed": 8,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": 1.0,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.75,
+        "p50_ms": 10.78,
+        "p95_ms": 17.93
+      },
+      "ur": {
+        "evaluated": 9,
+        "passed": 9,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 10.56,
+        "p95_ms": 34.68
+      }
+    },
+    "category": {
+      "ambiguous": {
+        "evaluated": 2,
+        "passed": 2,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": null,
+        "unsupported_rejection": null,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": null,
+        "language_signal_rate": 0.5,
+        "p50_ms": 1.11,
+        "p95_ms": 1.47
+      },
+      "direct": {
+        "evaluated": 5,
+        "passed": 5,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 11.57,
+        "p95_ms": 12.72
+      },
+      "hypothetical": {
+        "evaluated": 2,
+        "passed": 2,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 8.31,
+        "p95_ms": 10.78
+      },
+      "indirect": {
+        "evaluated": 5,
+        "passed": 5,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 9.22,
+        "p95_ms": 14.19
+      },
+      "misspelled": {
+        "evaluated": 1,
+        "passed": 1,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 9.92,
+        "p95_ms": 9.92
+      },
+      "multi-question": {
+        "evaluated": 1,
+        "passed": 1,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 34.68,
+        "p95_ms": 34.68
+      },
+      "numerical": {
+        "evaluated": 2,
+        "passed": 2,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.5,
+        "p50_ms": 17.93,
+        "p95_ms": 21.43
+      },
+      "unsupported": {
+        "evaluated": 2,
+        "passed": 2,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": null,
+        "unsupported_rejection": 1.0,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": null,
+        "language_signal_rate": 1.0,
+        "p50_ms": 8.85,
+        "p95_ms": 11.83
+      }
+    }
+  },
+  "errors": []
+}

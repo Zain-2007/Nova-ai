@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": {
+    "test.csv": "6e2cc36f57a11f19f26f6fd6dd64ccb94d1e2f966e76c88f943b9d049c11662f",
+    "answer_key.csv": "817a247a610390e91ce5ff585d12c7fee4cfdad435a3f8f895fd9930a48ab563"
+  },
+  "split_knowledge_counts": {
+    "train": 676,
+    "validation": 162,
+    "test": 162
+  },
+  "policy": "Held-out question and answer files are frozen. The index may contain only handbook facts, never question or answer files."
+}

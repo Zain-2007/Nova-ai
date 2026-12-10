@@ -1,0 +1,18 @@
+{
+  "lexical": {
+    "threshold": 3.0616634,
+    "validation_recall": 1.0,
+    "validation_unsupported_rejection": 0.9692,
+    "validation_examples": 375,
+    "positive_examples": 310,
+    "negative_examples": 65
+  },
+  "hybrid": {
+    "threshold": 7.25442329,
+    "validation_recall": 1.0,
+    "validation_unsupported_rejection": 0.9538,
+    "validation_examples": 375,
+    "positive_examples": 310,
+    "negative_examples": 65
+  }
+}

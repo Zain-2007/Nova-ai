@@ -1,0 +1,278 @@
+{
+  "split": "validation",
+  "evaluated": 500,
+  "complete_split": true,
+  "generated_at": "2026-12-10T13:04:25+05:00",
+  "test_sha256": null,
+  "configuration": {
+    "with_models": false,
+    "lexical_only": false,
+    "status": {
+      "gemini_configured": false,
+      "gemini": null,
+      "offline": null,
+      "active": "Grounded knowledge",
+      "mode": "offline",
+      "models": [
+        {
+          "name": "Gemini Flash",
+          "available": false,
+          "detail": "API key absent"
+        },
+        {
+          "name": "CPU language model",
+          "available": false,
+          "detail": "Local runtime unavailable"
+        },
+        {
+          "name": "Grounded knowledge",
+          "available": true,
+          "detail": "Retrieval and deterministic tools"
+        }
+      ],
+      "retrieval": "hybrid",
+      "knowledge_records": 1000,
+      "embedding": "multilingual-e5-small",
+      "embedding_issue": null,
+      "calibrated": true
+    }
+  },
+  "elapsed_seconds": 37.922,
+  "index_seconds": 20.385,
+  "metrics": {
+    "overall_pass_rate": 0.99,
+    "supported_accuracy": 0.9951,
+    "unsupported_rejection": 0.9538,
+    "clarification_rate": 1.0,
+    "false_answer_rate": 0.006,
+    "citation_accuracy": 0.9932,
+    "language_signal_rate": 0.908,
+    "p50_ms": 30.6,
+    "p95_ms": 78.66
+  },
+  "counts": {
+    "supported": 405,
+    "unsupported": 65,
+    "clarification": 30,
+    "passed": 495,
+    "false_answers": 3,
+    "references": 441,
+    "matching_references": 438,
+    "completion_models": {
+      "Grounded knowledge": 500
+    },
+    "failure_reasons": {
+      "unanswered or partial": 2,
+      "unknown claim not declined": 3
+    }
+  },
+  "breakdown": {
+    "language": {
+      "en": {
+        "evaluated": 167,
+        "passed": 164,
+        "overall_pass_rate": 0.982,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": 0.8636,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.018,
+        "citation_accuracy": 0.98,
+        "language_signal_rate": 1.0,
+        "p50_ms": 31.08,
+        "p95_ms": 82.16
+      },
+      "roman-ur": {
+        "evaluated": 167,
+        "passed": 165,
+        "overall_pass_rate": 0.988,
+        "supported_accuracy": 0.9853,
+        "unsupported_rejection": 1.0,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.7904,
+        "p50_ms": 30.72,
+        "p95_ms": 83.78
+      },
+      "ur": {
+        "evaluated": 166,
+        "passed": 166,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": 1.0,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9337,
+        "p50_ms": 30.38,
+        "p95_ms": 71.02
+      }
+    },
+    "category": {
+      "ambiguous": {
+        "evaluated": 30,
+        "passed": 30,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": null,
+        "unsupported_rejection": null,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": null,
+        "language_signal_rate": 0.9,
+        "p50_ms": 3.73,
+        "p95_ms": 9.39
+      },
+      "contextual": {
+        "evaluated": 30,
+        "passed": 30,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9333,
+        "p50_ms": 27.47,
+        "p95_ms": 63.63
+      },
+      "direct": {
+        "evaluated": 98,
+        "passed": 98,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9592,
+        "p50_ms": 28.65,
+        "p95_ms": 62.34
+      },
+      "hypothetical": {
+        "evaluated": 46,
+        "passed": 46,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9783,
+        "p50_ms": 30.38,
+        "p95_ms": 78.83
+      },
+      "indirect": {
+        "evaluated": 147,
+        "passed": 147,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9592,
+        "p50_ms": 30.33,
+        "p95_ms": 62.79
+      },
+      "misspelled": {
+        "evaluated": 19,
+        "passed": 17,
+        "overall_pass_rate": 0.8947,
+        "supported_accuracy": 0.8947,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 34.44,
+        "p95_ms": 127.91
+      },
+      "multi-question": {
+        "evaluated": 30,
+        "passed": 30,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.7667,
+        "p50_ms": 56.72,
+        "p95_ms": 132.51
+      },
+      "numerical": {
+        "evaluated": 35,
+        "passed": 35,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.3429,
+        "p50_ms": 31.94,
+        "p95_ms": 115.32
+      },
+      "unsupported": {
+        "evaluated": 65,
+        "passed": 62,
+        "overall_pass_rate": 0.9538,
+        "supported_accuracy": null,
+        "unsupported_rejection": 0.9538,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0462,
+        "citation_accuracy": 0.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 33.05,
+        "p95_ms": 83.78
+      }
+    }
+  },
+  "errors": [
+    {
+      "question_id": "DEV-0100",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0651"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "DEV-0151",
+      "cause": "unknown claim not declined",
+      "model": "Grounded knowledge",
+      "expected_references": [],
+      "returned_references": [
+        "NOVA-0831"
+      ]
+    },
+    {
+      "question_id": "DEV-0175",
+      "cause": "unknown claim not declined",
+      "model": "Grounded knowledge",
+      "expected_references": [],
+      "returned_references": [
+        "NOVA-0887"
+      ]
+    },
+    {
+      "question_id": "DEV-0401",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0652"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "DEV-0445",
+      "cause": "unknown claim not declined",
+      "model": "Grounded knowledge",
+      "expected_references": [],
+      "returned_references": [
+        "NOVA-0839"
+      ]
+    }
+  ]
+}

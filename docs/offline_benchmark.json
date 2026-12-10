@@ -1,0 +1,73 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "cases": 8,
+  "passed": 7,
+  "median_latency_ms": 734.7950000000001,
+  "sampled_peak_rss_mib": 1676.6,
+  "rows": [
+    {
+      "expected": "registrar",
+      "answer": "registrar",
+      "passed": true,
+      "elapsed_ms": 741.19,
+      "generated_tokens": 7,
+      "rss_mib": 1667.64
+    },
+    {
+      "expected": "75",
+      "answer": "75",
+      "passed": true,
+      "elapsed_ms": 514.19,
+      "generated_tokens": 7,
+      "rss_mib": 1669.32
+    },
+    {
+      "expected": "18",
+      "answer": "18",
+      "passed": true,
+      "elapsed_ms": 728.4,
+      "generated_tokens": 7,
+      "rss_mib": 1669.38
+    },
+    {
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "elapsed_ms": 761.07,
+      "generated_tokens": 10,
+      "rss_mib": 1671.01
+    },
+    {
+      "expected": "07:45",
+      "answer": "07:45",
+      "passed": true,
+      "elapsed_ms": 775.23,
+      "generated_tokens": 10,
+      "rss_mib": 1672.72
+    },
+    {
+      "expected": "registrar",
+      "answer": "must",
+      "passed": false,
+      "elapsed_ms": 558.27,
+      "generated_tokens": 6,
+      "rss_mib": 1674.45
+    },
+    {
+      "expected": "09:00",
+      "answer": "09:00",
+      "passed": true,
+      "elapsed_ms": 890.87,
+      "generated_tokens": 10,
+      "rss_mib": 1676.11
+    },
+    {
+      "expected": "two",
+      "answer": "two",
+      "passed": true,
+      "elapsed_ms": 503.65,
+      "generated_tokens": 6,
+      "rss_mib": 1676.6
+    }
+  ]
+}

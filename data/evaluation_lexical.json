@@ -1,0 +1,506 @@
+{
+  "split": "test",
+  "evaluated": 500,
+  "complete_split": true,
+  "generated_at": "2026-12-10T13:03:46+05:00",
+  "test_sha256": {
+    "test.csv": "6e2cc36f57a11f19f26f6fd6dd64ccb94d1e2f966e76c88f943b9d049c11662f",
+    "answer_key.csv": "817a247a610390e91ce5ff585d12c7fee4cfdad435a3f8f895fd9930a48ab563"
+  },
+  "configuration": {
+    "with_models": false,
+    "lexical_only": true,
+    "status": {
+      "gemini_configured": false,
+      "gemini": null,
+      "offline": null,
+      "active": "Grounded knowledge",
+      "mode": "offline",
+      "models": [
+        {
+          "name": "Gemini Flash",
+          "available": false,
+          "detail": "API key absent"
+        },
+        {
+          "name": "CPU language model",
+          "available": false,
+          "detail": "Local runtime unavailable"
+        },
+        {
+          "name": "Grounded knowledge",
+          "available": true,
+          "detail": "Retrieval and deterministic tools"
+        }
+      ],
+      "retrieval": "lexical",
+      "knowledge_records": 1000,
+      "embedding": null,
+      "embedding_issue": "disabled",
+      "calibrated": true
+    }
+  },
+  "elapsed_seconds": 2.027,
+  "index_seconds": 0.293,
+  "metrics": {
+    "overall_pass_rate": 0.95,
+    "supported_accuracy": 0.9432,
+    "unsupported_rejection": 0.9692,
+    "clarification_rate": 1.0,
+    "false_answer_rate": 0.03,
+    "citation_accuracy": 0.9661,
+    "language_signal_rate": 0.892,
+    "p50_ms": 3.16,
+    "p95_ms": 6.22
+  },
+  "counts": {
+    "supported": 405,
+    "unsupported": 65,
+    "clarification": 30,
+    "passed": 475,
+    "false_answers": 15,
+    "references": 442,
+    "matching_references": 427,
+    "completion_models": {
+      "Grounded knowledge": 500
+    },
+    "failure_reasons": {
+      "unanswered or partial": 10,
+      "wrong or incomplete citations": 13,
+      "unknown claim not declined": 2
+    }
+  },
+  "breakdown": {
+    "language": {
+      "en": {
+        "evaluated": 167,
+        "passed": 150,
+        "overall_pass_rate": 0.8982,
+        "supported_accuracy": 0.8889,
+        "unsupported_rejection": 0.9091,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0838,
+        "citation_accuracy": 0.9119,
+        "language_signal_rate": 1.0,
+        "p50_ms": 3.38,
+        "p95_ms": 6.56
+      },
+      "roman-ur": {
+        "evaluated": 167,
+        "passed": 163,
+        "overall_pass_rate": 0.976,
+        "supported_accuracy": 0.9706,
+        "unsupported_rejection": 1.0,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.006,
+        "citation_accuracy": 0.993,
+        "language_signal_rate": 0.7246,
+        "p50_ms": 3.27,
+        "p95_ms": 6.14
+      },
+      "ur": {
+        "evaluated": 166,
+        "passed": 162,
+        "overall_pass_rate": 0.9759,
+        "supported_accuracy": 0.9701,
+        "unsupported_rejection": 1.0,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9518,
+        "p50_ms": 2.96,
+        "p95_ms": 5.56
+      }
+    },
+    "category": {
+      "ambiguous": {
+        "evaluated": 30,
+        "passed": 30,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": null,
+        "unsupported_rejection": null,
+        "clarification_rate": 1.0,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": null,
+        "language_signal_rate": 0.9,
+        "p50_ms": 0.81,
+        "p95_ms": 1.63
+      },
+      "contextual": {
+        "evaluated": 30,
+        "passed": 30,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9667,
+        "p50_ms": 3.24,
+        "p95_ms": 5.21
+      },
+      "direct": {
+        "evaluated": 98,
+        "passed": 97,
+        "overall_pass_rate": 0.9898,
+        "supported_accuracy": 0.9898,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.8469,
+        "p50_ms": 3.16,
+        "p95_ms": 4.84
+      },
+      "hypothetical": {
+        "evaluated": 46,
+        "passed": 32,
+        "overall_pass_rate": 0.6957,
+        "supported_accuracy": 0.6957,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.2391,
+        "citation_accuracy": 0.807,
+        "language_signal_rate": 0.913,
+        "p50_ms": 3.61,
+        "p95_ms": 7.71
+      },
+      "indirect": {
+        "evaluated": 147,
+        "passed": 147,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.9796,
+        "p50_ms": 3.12,
+        "p95_ms": 4.98
+      },
+      "misspelled": {
+        "evaluated": 19,
+        "passed": 17,
+        "overall_pass_rate": 0.8947,
+        "supported_accuracy": 0.8947,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.1053,
+        "citation_accuracy": 0.9,
+        "language_signal_rate": 0.8421,
+        "p50_ms": 3.56,
+        "p95_ms": 6.14
+      },
+      "multi-question": {
+        "evaluated": 30,
+        "passed": 30,
+        "overall_pass_rate": 1.0,
+        "supported_accuracy": 1.0,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.7333,
+        "p50_ms": 6.14,
+        "p95_ms": 8.68
+      },
+      "numerical": {
+        "evaluated": 35,
+        "passed": 29,
+        "overall_pass_rate": 0.8286,
+        "supported_accuracy": 0.8286,
+        "unsupported_rejection": null,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0,
+        "citation_accuracy": 1.0,
+        "language_signal_rate": 0.5143,
+        "p50_ms": 2.72,
+        "p95_ms": 4.74
+      },
+      "unsupported": {
+        "evaluated": 65,
+        "passed": 63,
+        "overall_pass_rate": 0.9692,
+        "supported_accuracy": null,
+        "unsupported_rejection": 0.9692,
+        "clarification_rate": null,
+        "false_answer_rate": 0.0308,
+        "citation_accuracy": 0.0,
+        "language_signal_rate": 1.0,
+        "p50_ms": 3.03,
+        "p95_ms": 4.43
+      }
+    }
+  },
+  "errors": [
+    {
+      "question_id": "TEST-0027",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0315"
+      ],
+      "returned_references": [
+        "NOVA-0315"
+      ]
+    },
+    {
+      "question_id": "TEST-0068",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0992"
+      ],
+      "returned_references": [
+        "NOVA-0994",
+        "NOVA-0992"
+      ]
+    },
+    {
+      "question_id": "TEST-0096",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0782"
+      ],
+      "returned_references": [
+        "NOVA-0787",
+        "NOVA-0782"
+      ]
+    },
+    {
+      "question_id": "TEST-0188",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0004"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "TEST-0191",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0003"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "TEST-0194",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0321"
+      ],
+      "returned_references": [
+        "NOVA-0321"
+      ]
+    },
+    {
+      "question_id": "TEST-0222",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0003"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "TEST-0236",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0437"
+      ],
+      "returned_references": [
+        "NOVA-0439",
+        "NOVA-0437"
+      ]
+    },
+    {
+      "question_id": "TEST-0244",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0004"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "TEST-0273",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0301"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "TEST-0278",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0818"
+      ],
+      "returned_references": [
+        "NOVA-0819",
+        "NOVA-0818"
+      ]
+    },
+    {
+      "question_id": "TEST-0281",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0712"
+      ],
+      "returned_references": [
+        "NOVA-0703",
+        "NOVA-0712"
+      ]
+    },
+    {
+      "question_id": "TEST-0287",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0654"
+      ],
+      "returned_references": [
+        "NOVA-0582"
+      ]
+    },
+    {
+      "question_id": "TEST-0306",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0065"
+      ],
+      "returned_references": [
+        "NOVA-0064",
+        "NOVA-0065"
+      ]
+    },
+    {
+      "question_id": "TEST-0371",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0003"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "TEST-0373",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0432"
+      ],
+      "returned_references": [
+        "NOVA-0439",
+        "NOVA-0432"
+      ]
+    },
+    {
+      "question_id": "TEST-0392",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0306"
+      ],
+      "returned_references": [
+        "NOVA-0306"
+      ]
+    },
+    {
+      "question_id": "TEST-0397",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0813"
+      ],
+      "returned_references": [
+        "NOVA-0819",
+        "NOVA-0813"
+      ]
+    },
+    {
+      "question_id": "TEST-0422",
+      "cause": "unknown claim not declined",
+      "model": "Grounded knowledge",
+      "expected_references": [],
+      "returned_references": [
+        "NOVA-0871"
+      ]
+    },
+    {
+      "question_id": "TEST-0426",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0868"
+      ],
+      "returned_references": [
+        "NOVA-0867",
+        "NOVA-0868"
+      ]
+    },
+    {
+      "question_id": "TEST-0436",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0068"
+      ],
+      "returned_references": [
+        "NOVA-0064",
+        "NOVA-0068"
+      ]
+    },
+    {
+      "question_id": "TEST-0476",
+      "cause": "unknown claim not declined",
+      "model": "Grounded knowledge",
+      "expected_references": [],
+      "returned_references": [
+        "NOVA-0871"
+      ]
+    },
+    {
+      "question_id": "TEST-0485",
+      "cause": "unanswered or partial",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0004"
+      ],
+      "returned_references": []
+    },
+    {
+      "question_id": "TEST-0488",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0709"
+      ],
+      "returned_references": [
+        "NOVA-0703",
+        "NOVA-0709"
+      ]
+    },
+    {
+      "question_id": "TEST-0498",
+      "cause": "wrong or incomplete citations",
+      "model": "Grounded knowledge",
+      "expected_references": [
+        "NOVA-0969"
+      ],
+      "returned_references": [
+        "NOVA-0968",
+        "NOVA-0969"
+      ]
+    }
+  ]
+}
